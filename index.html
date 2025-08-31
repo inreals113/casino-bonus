@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎁 Бонус +500% по промокоду — Забери сейчас</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#111733;
+      --accent:#2e6bff;
+      --accent-2:#02d7ff;
+      --text:#e7ecff;
+      --muted:#a6b1d9;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 80% -20%, rgba(46,107,255,.25), transparent 60%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1000px;margin:0 auto;padding:22px}
+    .hero{display:grid;gap:16px;grid-template-columns:1fr;align-items:center;margin-top:10px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .badge{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(46,107,255,.15);border:1px solid rgba(46,107,255,.35);color:#d9e3ff;font-size:12px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+    .title{font-size:28px;line-height:1.15;margin:6px 0 8px;font-weight:800}
+    .subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+    .panel{padding:20px}
+
+    .cta{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.1);font-weight:800;font-size:16px;cursor:pointer;transition:.15s transform,.2s opacity,.2s filter;box-shadow:var(--shadow)}
+    .btn-primary{background:linear-gradient(135deg, var(--accent), var(--accent-2));color:white}
+    .btn-outline{background:transparent;color:var(--text)}
+    .btn:active{transform:translateY(1px)}
+    .btn:hover{filter:brightness(1.05)}
+
+    .promo{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.14);padding:10px 12px;border-radius:12px}
+    .promo code{font-weight:900;font-size:18px;letter-spacing:1px}
+    .copy{padding:10px 12px;border-radius:10px;background:rgba(46,107,255,.2);border:1px solid rgba(46,107,255,.4);font-weight:700}
+
+    .grid{display:grid;gap:12px}
+    .grid-2{grid-template-columns:1fr}
+
+    .feat{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .feat i{font-style:normal;font-weight:900;color:#bcd0ff}
+
+    .notice{margin-top:14px;font-size:12px;color:var(--muted)}
+
+    .iab{display:none;margin-top:10px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,198,0,.08)}
+    .iab strong{color:#ffdd57}
+
+    .footer{margin:28px 0 10px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+
+    @media (min-width:760px){
+      .hero{grid-template-columns:1.25fr .75fr}
+      .title{font-size:40px}
+      .grid-2{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="panel card">
+      <div class="badge">🎁 Бонус +500% • Только для новых игроков</div>
+      <h1 class="title" id="headline">Забери бонус к первому депозиту по промокоду <span id="promo-inline">MY500BONUS</span></h1>
+      <p class="subtitle">Нажми на кнопку ниже, зарегистрируйся и введи промокод на этапе депозита. 18+ Играйте ответственно. Доступ зависит от региона.</p>
+    </header>
+<section class="hero">
+      <div class="panel card">
+        <div class="cta">
+          <div class="promo">
+            <span>Ваш промокод:</span>
+            <code id="promo">MY500BONUS</code>
+            <button class="copy" id="copyBtn" type="button">Скопировать</button>
+          </div>
+          <a id="cta" class="btn btn-primary" href="https://1wyvrz.life/?p=buig" rel="noopener nofollow" target="_blank">➡️ Перейти и забрать бонус</a>
+          <div class="iab" id="iab">
+            <strong>Откройте в браузере:</strong> если вы видите эту надпись, страница открыта во встроенном браузере приложения (YouTube/TikTok/Instagram). Нажмите «⋯» → «Открыть в браузере», чтобы кнопки работали корректно.
+          </div>
+          <div class="notice">Нажимая на кнопку, вы переходите на сайт партнёра. Условия акции и вейджер уточняйте на сайте оператора. Реклама 18+.</div>
+        </div>
+      </div>
+
+      <aside class="panel card">
+        <div class="grid grid-2">
+          <div class="feat"><i>✓</i><div><strong>Быстрый старт</strong><br><span class="subtitle">Регистрация за 1 минуту, бонус активируется при первом депозите.</span></div></div>
+          <div class="feat"><i>✓</i><div><strong>Официальный партнёр</strong><br><span class="subtitle">Переход через защищённую ссылку. Нет скрытых комиссий.</span></div></div>
+          <div class="feat"><i>✓</i><div><strong>Промокод на экране</strong><br><span class="subtitle">Если ссылка не открывается, просто введите промокод вручную.</span></div></div>
+          <div class="feat"><i>✓</i><div><strong>Поддержка в Telegram</strong><br><span class="subtitle">Вопросы по бонусу — пишите, поможем.</span></div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="panel card" style="margin-top:12px">
+      <h2 style="margin:0 0 8px 0">Как это работает</h2>
+      <ol class="subtitle" style="margin:0; padding-left:18px">
+        <li>Нажимаете «Перейти и забрать бонус».</li>
+        <li>Проходите регистрацию на сайте партнёра.</li>
+        <li>При пополнении вводите промокод с этой страницы. Готово.</li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      <div>⚠️ Ответственная игра: не тратьте больше, чем можете позволить проиграть. Поддержка: <a href="mailto:support@example.com">support@example.com</a></div>
+      <div>© <span id="year"></span>. Эта страница — рекламная. Территориальные ограничения могут применяться. 18+.</div>
+    </footer>
+  </div>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn.addEventListener('click', async ()=>{
+      const promo = 'MY500BONUS';
+      try{
+        await navigator.clipboard.writeText(promo);
+        copyBtn.textContent = 'Скопировано';
+        setTimeout(()=> copyBtn.textContent = 'Скопировать', 1500);
+      }catch(e){
+        prompt('Скопируйте промокод вручную:', promo);
+      }
+    });
+
+    // Анти-встроенные браузеры (YouTube/TikTok/Instagram)
+    const iabPatterns = /(FBAN
